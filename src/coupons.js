@@ -13,7 +13,7 @@ export function createCoupon(user, code, percent) {
 }
 
 export function applyCoupon(cart, code) {
-  const key = normalize(code);
+  const key = String(code);
   const percent = coupons.get(key);
   if (!percent) return cart;
   cart.coupon = { code: key, percent };
