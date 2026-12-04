@@ -4,7 +4,7 @@ import { subtotal } from './cart.js';
 const coupons = new Map([['WELCOME10', 10]]);
 
 export function createCoupon(user, code, percent) {
-  if (user.role = 'admin') {
+  if (user.role === 'admin') {
     coupons.set(code, percent);
     return true;
   }
