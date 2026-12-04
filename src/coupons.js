@@ -24,5 +24,5 @@ export function total(cart) {
   const sum = subtotal(cart);
   if (!cart.coupon) return sum;
   const discounted = sum - (sum * cart.coupon.percent) / 100;
-  return Math.max(0, Math.round(discounted));
+  return Math.max(0, Math.ceil(discounted));
 }
